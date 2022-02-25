@@ -1,4 +1,11 @@
-console.log(document.querySelector('h3'));
-console.log(document.querySelector('.h3-danger'));
-console.log(document.querySelector('#parrafo'));
-console.log(document.getElementById('parrafo'));
+const lista = document.getElementById('lista');
+const arrayElement = ['primer Elemento', 'segundo', 'tercero']
+
+arrayElement.forEach(x => console.log(x));
+arrayElement.forEach(x => {
+
+    const li = document.createElement('li')
+    li.textContent = x
+    lista.appendChild(li)
+
+});
